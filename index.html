@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aura Ledger</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="app">
+    <header class="hero">
+      <h1>Aura Ledger</h1>
+      <p class="tagline">Log the little things. Tally your glow.</p>
+    </header>
+
+    <section class="scoreboard" aria-live="polite">
+      <div class="score-block">
+        <div id="total" class="total">0</div>
+        <div class="score-label">aura points</div>
+      </div>
+      <div class="tier-block">
+        <div id="tier-emoji" class="tier-emoji">🕯️</div>
+        <div id="tier-label" class="tier-label">Flickering</div>
+      </div>
+      <div class="streak-block">
+        <div id="streak" class="streak">🔥 0</div>
+        <div class="score-label">day streak</div>
+      </div>
+    </section>
+
+    <form id="log-form" class="log-form" autocomplete="off">
+      <input
+        id="entry"
+        class="entry"
+        type="text"
+        placeholder="e.g. went to the gym, then doomscrolled for an hour…"
+        aria-label="What did you do?"
+      />
+      <button type="submit" class="add-btn">Log it</button>
+    </form>
+
+    <p id="reaction" class="reaction" aria-live="polite"></p>
+
+    <ul id="ledger" class="ledger" aria-label="Today's log"></ul>
+
+    <button id="reset" class="reset-btn" type="button">Clear today</button>
+  </main>
+
+  <script src="aura.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
